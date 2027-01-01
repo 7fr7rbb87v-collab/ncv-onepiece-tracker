@@ -1,11 +1,11 @@
 {
-  "last_checked": "2026-12-31 18:28:23 UTC",
+  "last_checked": "2027-01-01 00:03:20 UTC",
   "ebay": {
     "enabled": true,
     "status": "success",
     "marketplace_id": "EBAY_US",
     "watchlist_count": 15,
-    "last_checked": "2026-12-31 18:28:23 UTC",
+    "last_checked": "2027-01-01 00:03:20 UTC",
     "listings_found": 420,
     "errors": []
   },
